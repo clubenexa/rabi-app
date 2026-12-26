@@ -1,0 +1,32 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Meu Rabi</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:radial-gradient(120% 80% at 50% 0%,#1B2760 0%,#0E1638 60%);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+main{width:100%;max-width:420px;text-align:center}
+img{width:96px;height:96px;border-radius:22px;box-shadow:0 12px 36px rgba(0,0,0,.4)}
+p{color:#C9CFEA;font-size:16px;line-height:1.5;margin:22px 0 26px}
+a.b{display:block;background:#F5C15A;color:#0E1638;font-weight:700;font-size:18px;text-decoration:none;border-radius:999px;padding:17px 24px;margin:0 0 14px}
+</style></head><body><main>
+<img src="/icone-512.png" alt="Meu Rabi" width="96" height="96">
+<p id="msg">Abrindo o Meu Rabi…</p>
+<a class="b" id="ir" href="/baixar/">Toque aqui se não abrir</a>
+<noscript><a class="b" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6848233984&amp;code=ATALAIA">Tenho iPhone</a><a class="b" href="/?cupom=ATALAIA">Tenho Android</a></noscript>
+</main>
+<script>
+// Página de passagem (26/12/2026): conta de onde veio o toque no botão do direct e segue para o destino.
+// /ir/?o=<origem>&p=iphone|android. O destino é fixo aqui (não vem do link), para ninguém usar a página para mandar a outro lugar.
+(function(){var U='https://qrswbqluchvaxojjfkka.supabase.co/functions/v1/origem';
+var D={iphone:'https://apps.apple.com/redeem?ctx=offercodes&id=6848233984&code=ATALAIA',android:'https://meurabi.com.br/?cupom=ATALAIA'};
+var q=new URLSearchParams(location.search),o=(q.get('o')||'').toLowerCase(),p=(q.get('p')||'').toLowerCase();
+if(!/^[a-z0-9-]{1,24}$/.test(o))o='direto';
+var d=D[p];if(!d){location.replace('/baixar/?o='+o);return}
+document.getElementById('ir').href=d;
+var foi=false;function vai(){if(foi)return;foi=true;location.replace(d)}
+try{fetch(U,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({app:'rabi',origem:o,evento:p}),keepalive:true}).then(vai,vai)}catch(x){vai()}
+setTimeout(vai,700);
+})();
+</script>
+</body></html>
