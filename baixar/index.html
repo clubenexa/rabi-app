@@ -21,6 +21,15 @@ a.b:active{transform:scale(.98)}
 <img src="/icone-512.png" alt="Meu Rabi" width="96" height="96">
 <h1>Qual é o seu celular?</h1>
 <p>Toque no botão do seu aparelho.</p>
-<a class="b" href="https://apps.apple.com/br/app/meu-rabi/id6848233984">Tenho iPhone</a>
-<a class="b" href="/boas-vindas">Tenho Android</a>
-</main></body></html>
+<a class="b" data-ev="iphone" href="https://apps.apple.com/br/app/meu-rabi/id6848233984">Tenho iPhone</a>
+<a class="b" data-ev="android" href="/boas-vindas">Tenho Android</a>
+</main>
+<script>
+// Link rastreável: /baixar?o=yt (YouTube), ?o=ig (Instagram)... Só conta a visita e o botão tocado; não guarda nada da pessoa.
+(function(){var A='rabi',U='https://qrswbqluchvaxojjfkka.supabase.co/functions/v1/origem';
+var o=(new URLSearchParams(location.search).get('o')||'').toLowerCase();if(!/^[a-z0-9-]{1,24}$/.test(o))o='direto';
+function m(e){try{fetch(U,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({app:A,origem:o,evento:e}),keepalive:true})}catch(x){}}
+m('visita');var b=document.querySelectorAll('a[data-ev]');for(var i=0;i<b.length;i++)b[i].addEventListener('click',function(){m(this.getAttribute('data-ev'))});
+})();
+</script>
+</body></html>
