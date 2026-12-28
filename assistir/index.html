@@ -93,7 +93,7 @@ footer p{margin:4px 0}
 <section class="assistir"><div class="cx">
 <h1>Aula: o jeito de orar que chega a Deus. Assista até o fim.</h1>
 <div class="palco">
-<video id="vsl" src="/video/vsl.mp4" poster="/video/capa.jpg" playsinline webkit-playsinline preload="auto" muted disablepictureinpicture controlslist="nodownload noplaybackrate"></video>
+<video id="vsl" src="/video/vsl-5.mp4" poster="/video/capa.jpg" playsinline webkit-playsinline preload="auto" muted disablepictureinpicture controlslist="nodownload noplaybackrate"></video>
 <button class="tampa" id="tampa" type="button"><span class="play" aria-hidden="true"></span><b id="tampa-texto">Toque para ouvir</b></button>
 <button class="do-comeco" id="do-comeco" type="button" hidden>Ver do começo</button>
 </div>
@@ -107,8 +107,10 @@ footer p{margin:4px 0}
 
 <section><div class="cx">
 <p class="rotulo">Para quem é</p>
-<h2>Se a sua vida de oração anda assim, é para você</h2>
+<h2>Se você se enxerga aqui, é para você</h2>
 <div class="grade">
+<div class="cartao"><h3>Abre a Bíblia na sorte</h3><p>Quer estudar, mas não sabe por onde começar. Onde cair, é ali que você lê.</p></div>
+<div class="cartao"><h3>Só sabe o que te contaram</h3><p>Conhece as histórias pela boca dos outros. Abrir, ler e entender por você mesmo, nunca conseguiu.</p></div>
 <div class="cartao"><h3>Você ora correndo</h3><p>Fala as mesmas frases de sempre, antes de dormir, e sente que a oração bate no teto e volta.</p></div>
 <div class="cartao"><h3>Lê e não entende</h3><p>Abre a Bíblia com a melhor das intenções, lê um capítulo inteiro e, se alguém perguntar, não sabe dizer o que leu.</p></div>
 <div class="cartao"><h3>Começa e para</h3><p>Já fez plano de ler a Bíblia em um ano. Durou uma semana. O plano ficou parado no dia dezenove.</p></div>
@@ -116,6 +118,12 @@ footer p{margin:4px 0}
 <div class="cartao"><h3>Carrega culpa</h3><p>Todo mundo na igreja parece ter uma vida de oração forte. Menos você.</p></div>
 </div>
 <p class="frase" style="margin-top:48px">Você não é fraco na fé. Só nunca teve quem te ensinasse.</p>
+</div></section>
+
+<section><div class="cx">
+<p class="rotulo">Por que é difícil sozinho</p>
+<h2>A Bíblia precisa ser estudada, e não simplesmente lida</h2>
+<p class="sub">Não é falta de inteligência. A Bíblia é um livro milenar, escrito em outra época, em outras línguas, para outros povos. Sem um guia, dá para ler todos os dias e continuar sem entender.</p>
 </div></section>
 
 <section><div class="cx">
@@ -135,8 +143,9 @@ footer p{margin:4px 0}
 <p class="sub">Rabi quer dizer mestre. Era assim que os discípulos chamavam Jesus, e foram eles que pediram: “Senhor, ensina-nos a orar” (Lucas 11:1). Ninguém aprende a orar sozinho.</p>
 <div class="grade">
 <div class="cartao"><p class="n">1</p><h3>Te ensina a orar</h3><p>Todo dia, uma oração guiada com um trecho da Bíblia, passo a passo. Sem pressa e sem cronômetro.</p></div>
-<div class="cartao"><p class="n">2</p><h3>Responde mostrando onde está escrito</h3><p>Pergunte o que quiser, a qualquer hora. Ele abre a Bíblia, mostra a passagem e explica com calma, sem puxar para nenhuma igreja.</p></div>
-<div class="cartao"><p class="n">3</p><h3>Te ajuda a não parar</h3><p>Ele lembra de você e do que você contou. E cada dia de oração mantém a sua lâmpada acesa, sem ninguém cobrando.</p></div>
+<div class="cartao"><p class="n">2</p><h3>Te mostra por onde começar</h3><p>Trilhas de estudo, lição por lição: a vida de Jesus, as parábolas, o princípio de tudo. Nada de abrir na sorte.</p></div>
+<div class="cartao"><p class="n">3</p><h3>Responde mostrando onde está escrito</h3><p>Pergunte o que quiser, a qualquer hora. Ele abre a Bíblia, mostra a passagem e explica com calma, sem puxar para nenhuma igreja.</p></div>
+<div class="cartao"><p class="n">4</p><h3>Te ajuda a não parar</h3><p>Ele lembra de você e do que você contou. E cada dia de oração mantém a sua lâmpada acesa, sem ninguém cobrando.</p></div>
 </div>
 </div></section>
 
@@ -197,7 +206,7 @@ footer p{margin:4px 0}
 contar('aula');
 document.querySelectorAll('.comprar').forEach(function (a) { a.addEventListener('click', function () { contar('comprar'); }); });
 (function () {
-  var MOMENTO = 317.4, v = document.getElementById('vsl'), tampa = document.getElementById('tampa'), texto = document.getElementById('tampa-texto');
+  var MOMENTO = 372.1, v = document.getElementById('vsl'), tampa = document.getElementById('tampa'), texto = document.getElementById('tampa-texto');
   var comeco = document.getElementById('do-comeco'), tudo = document.getElementById('oferta-toda'), barra = document.getElementById('barra-compra');
   var comSom = false, aberta = false, ultimo = 0;
   function ler(k) { try { return localStorage.getItem('rabi_vsl_' + k); } catch (e) { return null; } }
